@@ -101,9 +101,9 @@ Then stop and wait. Their answers shape everything after.
 - *Expert*: skip the basics, lead with what's actually novel, spend the time on the critique,
   the load-bearing assumption, and the comparison to frontier/commercial work.
 
-### Phase 3 — Guided explanation
+### Phase 3 — Guided explanation (one section per message — do not batch)
 
-Explain the paper at the calibrated level and focus, following the spirit above:
+Explain the paper at the calibrated level and focus, following the spirit above. The order:
 
 1. **The problem.** What is broken or open that this addresses? Why does it matter?
 2. **The primitives.** The vocabulary needed to hold the method. Define each in this paper's
@@ -114,9 +114,21 @@ Explain the paper at the calibrated level and focus, following the spirit above:
 5. **The load-bearing assumption.** The one thing the whole result rests on. Name it.
 6. **The weak link.** Least-proven part, deferred problems, where it breaks in the real world.
 
-Deliver this in digestible pieces. After the core explanation, pause and check in before
-moving to grounding ("Want me to go deeper on any of that before I connect it to what people
-are actually building?").
+**Critical: deliver ONE section per message and then stop.** Do not batch two or more sections
+together, do not pre-announce the rest, and do not end with a "next up" preview. After each
+section, ask one short, specific check-in question that invites the user to either (a) push back
+or ask about *this* section, or (b) say "next" to move on. Examples: "Make sense, or want me to
+go deeper on any of those primitives?" / "That's the method — anything unclear before I show
+you what they actually got?"
+
+This is what makes it feel like office hours instead of a lecture. The user should be able to
+interrupt the explanation at any boundary and have it not feel like they're derailing you. If
+they ask a question mid-section, stop the section, answer the question fully, then resume only
+when they signal "ok, keep going."
+
+Once the user has acknowledged section 6 (the weak link), pause and check in before moving to
+grounding: "Want me to dig deeper on any of that before I connect it to what people are
+actually building?"
 
 ### Phase 4 — Ground it against reality (web search)
 
