@@ -1,0 +1,8 @@
+# the user's local paper memory is private data, never commit it
+paper-memory/
+
+# OS / editor noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
